@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Table Generator</title>
+    <link rel="stylesheet" href="sann.css">
+</head>
+<body>
+    <div class="container">
+        <h1>tugas tabel generator</h1>
+        <p>Masukkan jumlah baris dan kolom yang Anda inginkan.</p>
+        <div class="input-group">
+            <label for="rows">Jumlah Baris:</label>
+            <input type="number" id="rows" value="3" min="1">
+        </div>
+        <div class="input-group">
+            <label for="cols">Jumlah Kolom:</label>
+            <input type="number" id="cols" value="3" min="1">
+        </div>
+        <button onclick="generateTable()">Buat Tabel</button>
+        <div id="table-container"></div>
+    </div>
+    
+    <script src="sann.js"></script>
+</body>
+</html>
